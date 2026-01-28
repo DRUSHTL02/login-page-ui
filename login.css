@@ -1,0 +1,156 @@
+body{
+    margin: 0;
+    min-height: 100vh;
+    background-color: #6fa3c8;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Arial;
+}
+
+.outer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card{
+    width: 300px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+    padding: 30px 50px;
+}
+.card h3{
+    margin-bottom: 30px;
+    font-weight: 600;
+    color: rgb(94, 94, 94);
+}
+label{
+    display: block;
+    margin-top: 25px;
+    margin-bottom: 5px;
+    color: gray;
+}
+input[type="text"],
+input[type="password"]{
+    width: 93%;
+    padding: 10px;
+    border: 1px solid lightgray;
+    border-radius: 5px;
+}
+input[type="checkbox"]{
+    width: 20px;
+    height: 20px;
+    accent-color: #f05b8c;
+}
+.remember{
+    margin-top: 15px;
+}
+.remember label{
+    display: inline;
+    margin-left: 5px;
+}
+.login-btn{
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    border: none;
+    background-color: #f05b8c;
+    color: white;
+    font-size: 16px;
+    border-radius: 6px;
+}
+.login-btn:hover{
+    box-shadow: 0 0 10px gray;
+    cursor: pointer;
+}
+.forgot{
+    text-align: right;
+    color: gray;
+    margin-top: 10px;
+}
+.or{
+    text-align: center;
+    margin: 20px 0;
+    position: relative;
+}
+.or span{
+    background-color: white;
+    padding: 5px 10px;
+    border: 1px solid lightgray;
+    border-radius: 5px;
+}
+.social{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+.icon i{
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 3px solid;
+    font-size: 18px;
+}
+.icon:hover{
+    background-color: lightgray;
+    border-radius: 50%;
+    cursor: pointer;
+    transform: scale(1.1);
+    transition: 0.3s;
+}
+.google{
+    font-size: 25px;
+    color: rgb(210, 10, 10);
+    border-color: rgb(210, 10, 10);
+}
+.facebook{
+    font-size: 25px;
+    color: #538fba;
+    border-color: #538fba;
+}
+.linkedin{
+    font-size: 25px;
+    color: rgb(2, 131, 175);
+    border-color:rgb(2, 131, 175);
+}
+.signup{
+    text-align: center;
+    color: gray;
+}
+
+.signup span{
+    color: gray;
+    text-decoration: underline;
+}
+.signup span:hover{
+    color: #f05b8c;
+    cursor: pointer;
+}
+input:focus{
+    outline: none;
+    border-color: #f05b8c;
+}
+@media (max-width: 480px){
+
+    .card{
+        width: 90%;
+        padding: 30px;
+        
+    }
+
+    h2{
+        text-align: center;
+    }
+
+    .login-btn{
+        font-size: 14px;
+    }
+}
